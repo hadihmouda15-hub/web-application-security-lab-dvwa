@@ -3,11 +3,11 @@
 ## Project Overview
 
 This project demonstrates a complete **Web Application Security Lab** built within a controlled virtual environment.  
-The main objective is to analyze common web application vulnerabilities, observe how they manifest at the **application**, **network**, and **log** levels, and understand both **offensive** and **defensive** security concepts.
+The main objective is to analyze common web application vulnerabilities, observe how they manifest at the **application**, **network**, and **log** levels, and understand both vulnerability assessment and defensive security concepts.
 
 The lab focuses on:
 
-- Web application attack surface analysis
+- Web application attack surface assessment
 - Client-side and server-side vulnerabilities
 - Traffic inspection and log correlation
 - Secure development awareness
@@ -79,11 +79,11 @@ The backend database was initialized, and the application was successfully authe
 - HTTP request/response containing injected payload
 - Wireshark capture of the HTTP GET request
 
-**Impact:**
+**Potential Impact:**
 
-- Cookie theft
-- Session hijacking
-- Phishing attacks
+- Session compromise risks
+- Client-side security violations
+- User trust and data integrity concerns
 
 #### 2. Stored XSS
 
@@ -107,11 +107,11 @@ The backend database was initialized, and the application was successfully authe
 - Apache access logs showing POST requests
 - Wireshark capture of POST HTTP traffic
 
-**Impact:**
+**Potential Impact:**
 
-- Persistent attacks affecting multiple users
-- Account compromise
-- Long-term client-side exploitation
+- Persistent client-side security risks
+- Exposure of user sessions
+- Increased attack surface over time
 
 #### 3. DOM-based XSS
 
@@ -135,10 +135,10 @@ The backend database was initialized, and the application was successfully authe
 - Wireshark capture showing encoded payload in GET request
 - No corresponding malicious behavior in server-side logs
 
-**Impact:**
+**Potential Impact:**
 
-- Client-side exploitation
-- Harder detection using traditional server logs
+- Client-side security risks
+- Reduced visibility in traditional server-side logging
 
 ---
 
@@ -162,10 +162,10 @@ The backend database was initialized, and the application was successfully authe
 - information_schema.tables
 - information_schema.columns
 
-**Data Extraction:**
+**Observed Exposure:**
 
-- User credentials
-- Account status fields
+- User-related data fields
+- Application metadata
 
 **Behavior:**
 
@@ -189,9 +189,9 @@ In this phase, Blind SQL Injection was exploited where SQL query results were no
 
 - ASCII(SUBSTRING(database(), position, 1))
 
-**Result:**
+**Observed Result:**
 
-- database() = dvwa
+- database() value identified within the test environment
 
 **Character Extraction:**
 
@@ -212,7 +212,7 @@ In this phase, Blind SQL Injection was exploited where SQL query results were no
 
 Evidence for this project includes:
 
-- Screenshots of successful payload execution
+- Screenshots demonstrating vulnerability behavior
 - Apache access log snippets showing malicious requests
 - Network captures (pcap) illustrating HTTP traffic patterns
 
@@ -235,7 +235,7 @@ These controls were **not implemented** in this lab, as the focus was on vulnera
 
 ## Conclusion
 
-This lab provided hands-on experience with real-world web application vulnerabilities and demonstrated how attacks manifest across multiple layers: browser behavior, server logs, and network traffic.  
+This lab provided hands-on experience with common web application vulnerabilities and demonstrated how security issues manifest across multiple layers: browser behavior, server logs, and network traffic.  
 The project reinforces key concepts in **Web Security**, **Traffic Analysis**, and **Digital Forensics**, and highlights the importance of secure coding practices and layered defenses.
 
 ---
